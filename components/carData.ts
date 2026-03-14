@@ -1,0 +1,253 @@
+export interface Car {
+  id: string
+  name: string
+  brand: string
+  price: string
+  priceNum: number
+  year: number
+  fuel: string
+  type: string
+  km: string
+  transmission: string
+  tag: string
+  tagColor: string
+  image: string
+  features: string[]
+  description: string
+  color: string
+}
+
+export const cars: Car[] = [
+  {
+    id: 'jeep-compass',
+    name: 'Jeep Compass',
+    brand: 'Jeep',
+    price: '₹18,50,000',
+    priceNum: 1850000,
+    year: 2021,
+    fuel: 'Diesel',
+    type: 'SUV',
+    km: '32,000 km',
+    transmission: 'Automatic',
+    tag: 'Available',
+    tagColor: '#E10000',
+    // Jeep Compass - dark SUV on road
+    image: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&q=85',
+    features: ['4x4 Drive', 'Panoramic Roof', 'Leather Seats', 'Touchscreen'],
+    description: 'Iconic American off-road SUV with premium interior and rugged capability.',
+    color: '#1a3a5c',
+  },
+  {
+    id: 'ford-endeavour',
+    name: 'Ford Endeavour',
+    brand: 'Ford',
+    price: '₹32,00,000',
+    priceNum: 3200000,
+    year: 2020,
+    fuel: 'Diesel',
+    type: 'SUV',
+    km: '48,000 km',
+    transmission: 'Automatic',
+    tag: 'Premium',
+    tagColor: '#C9A84C',
+    // Large silver/white body-on-frame SUV
+    image: 'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&q=85',
+    features: ['7 Seater', 'Terrain Management', 'SYNC3 System', 'LED DRLs'],
+    description: 'Commanding road presence with best-in-class towing and 7-seat family comfort.',
+    color: '#2a2a2a',
+  },
+  {
+    id: 'mahindra-thar',
+    name: 'Mahindra Thar',
+    brand: 'Mahindra',
+    price: '₹15,50,000',
+    priceNum: 1550000,
+    year: 2022,
+    fuel: 'Diesel',
+    type: 'Off-Road',
+    km: '18,000 km',
+    transmission: 'Manual',
+    tag: '🔥 Hot Pick',
+    tagColor: '#E10000',
+    // Open-top rugged 4x4 jeep / off-road vehicle
+    image: 'https://images.unsplash.com/photo-1614026480209-cd9934144671?w=800&q=85',
+    features: ['4x4 Low Ratio', 'Convertible Top', 'Locking Diff', 'Steel Bumper'],
+    description: "India's most iconic off-roader, completely reimagined for the modern adventurer.",
+    color: '#3d2200',
+  },
+  {
+    id: 'toyota-fortuner',
+    name: 'Toyota Fortuner',
+    brand: 'Toyota',
+    price: '₹35,00,000',
+    priceNum: 3500000,
+    year: 2021,
+    fuel: 'Diesel',
+    type: 'SUV',
+    km: '41,000 km',
+    transmission: 'Automatic',
+    tag: 'Premium',
+    tagColor: '#C9A84C',
+    // Bold silver/white Toyota SUV - lifestyle shot
+    image: 'https://images.unsplash.com/photo-1621993202323-2358de9f4f08?w=800&q=85',
+    features: ['8 Airbags', 'Active TRAC', 'JBL Sound', 'Ventilated Seats'],
+    description: 'The undisputed king of premium SUVs in India — legendary reliability meets luxury.',
+    color: '#1e3a2a',
+  },
+  {
+    id: 'hyundai-creta',
+    name: 'Hyundai Creta',
+    brand: 'Hyundai',
+    price: '₹12,80,000',
+    priceNum: 1280000,
+    year: 2022,
+    fuel: 'Petrol',
+    type: 'Compact SUV',
+    km: '22,000 km',
+    transmission: 'Automatic',
+    tag: 'Best Value',
+    tagColor: '#22c55e',
+    // Modern compact crossover SUV
+    image: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=85',
+    features: ['Panoramic Sunroof', 'BlueLink Connected', 'BOSE Sound', 'Wireless Charging'],
+    description: "India's best-selling SUV — packed with features and perfect for every road.",
+    color: '#1a2a3a',
+  },
+  {
+    id: 'tata-harrier',
+    name: 'Tata Harrier',
+    brand: 'Tata',
+    price: '₹17,40,000',
+    priceNum: 1740000,
+    year: 2021,
+    fuel: 'Diesel',
+    type: 'SUV',
+    km: '29,000 km',
+    transmission: 'Automatic',
+    tag: 'Available',
+    tagColor: '#E10000',
+    // Bold dark urban SUV front shot
+    image: 'https://images.unsplash.com/photo-1617886903355-9354bb57751f?w=800&q=85',
+    features: ['Land Rover Derived Platform', 'JBL 9-Speaker', 'iRA Connected', 'AWD Ready'],
+    description: "Tata's flagship SUV with Land Rover DNA — bold design meets tech-forward cabin.",
+    color: '#2d1a00',
+  },
+  {
+    id: 'maruti-vitara-brezza',
+    name: 'Maruti Vitara Brezza',
+    brand: 'Maruti',
+    price: '₹9,80,000',
+    priceNum: 980000,
+    year: 2022,
+    fuel: 'Petrol Hybrid',
+    type: 'Compact SUV',
+    km: '15,000 km',
+    transmission: 'Automatic',
+    tag: 'New Arrival',
+    tagColor: '#3b82f6',
+    // Compact sporty crossover
+    image: 'https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=800&q=85',
+    features: ['Smart Hybrid', 'Heads-Up Display', 'Arkamys Sound', 'Sunroof'],
+    description: 'Maruti reliability with bold new styling and best-in-class fuel economy.',
+    color: '#1a1a3a',
+  },
+  {
+    id: 'kia-seltos',
+    name: 'Kia Seltos',
+    brand: 'Kia',
+    price: '₹14,20,000',
+    priceNum: 1420000,
+    year: 2022,
+    fuel: 'Petrol',
+    type: 'Compact SUV',
+    km: '26,000 km',
+    transmission: 'DCT',
+    tag: 'Available',
+    tagColor: '#E10000',
+    // Modern red/orange compact SUV
+    image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=85',
+    features: ['Bose Premium Sound', 'Panoramic Sunroof', 'Ventilated Seats', 'Drive Modes'],
+    description: 'Kia quality and design at an unbeatable price — a top-rated compact SUV.',
+    color: '#3a1a1a',
+  },
+  {
+    id: 'honda-city',
+    name: 'Honda City',
+    brand: 'Honda',
+    price: '₹11,50,000',
+    priceNum: 1150000,
+    year: 2021,
+    fuel: 'Petrol',
+    type: 'Sedan',
+    km: '35,000 km',
+    transmission: 'CVT',
+    tag: 'Available',
+    tagColor: '#E10000',
+    // Sleek silver sedan
+    image: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=85',
+    features: ['Honda Sensing', 'LaneWatch', 'Wireless Android Auto', 'LED Headlamps'],
+    description: 'The executive sedan that defined a generation — refined, reliable, and elegant.',
+    color: '#1a2a1a',
+  },
+  {
+    id: 'mg-hector',
+    name: 'MG Hector',
+    brand: 'MG',
+    price: '₹19,50,000',
+    priceNum: 1950000,
+    year: 2021,
+    fuel: 'Petrol + BS6',
+    type: 'SUV',
+    km: '38,000 km',
+    transmission: 'DCT',
+    tag: 'Available',
+    tagColor: '#E10000',
+    // Large white/silver modern SUV
+    image: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=800&q=85',
+    features: ['14" Touchscreen', 'Panoramic Sunroof', 'ADAS Suite', 'Connected Car Tech'],
+    description: "India's first internet car — massive screen, massive style, massive value.",
+    color: '#2a2a1a',
+  },
+  {
+    id: 'toyota-innova-crysta',
+    name: 'Toyota Innova Crysta',
+    brand: 'Toyota',
+    price: '₹22,00,000',
+    priceNum: 2200000,
+    year: 2020,
+    fuel: 'Diesel',
+    type: 'MPV',
+    km: '55,000 km',
+    transmission: 'Automatic',
+    tag: 'Available',
+    tagColor: '#E10000',
+    // Silver/white MPV van style
+    image: 'https://images.unsplash.com/photo-1563720223185-11003d516935?w=800&q=85',
+    features: ['8 Seater', 'Captain Seats', 'Dual Rear AC', 'Toyota Safety Sense'],
+    description: "The undisputed champion of Indian family travel — Toyota's legendary MPV.",
+    color: '#1a3a1a',
+  },
+  {
+    id: 'volkswagen-polo',
+    name: 'Volkswagen Polo',
+    brand: 'Volkswagen',
+    price: '₹8,50,000',
+    priceNum: 850000,
+    year: 2020,
+    fuel: 'Petrol',
+    type: 'Hatchback',
+    km: '42,000 km',
+    transmission: 'Manual',
+    tag: 'Best Value',
+    tagColor: '#22c55e',
+    // Red sporty European hatchback
+    image: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=85',
+    features: ['German Engineering', 'TSI Engine', 'Premium Build', 'MIB Infotainment'],
+    description: "European premium hatch — the Polo's rock-solid build quality speaks for itself.",
+    color: '#3a1a1a',
+  },
+]
+
+export const brands = ['All', 'Jeep', 'Ford', 'Mahindra', 'Toyota', 'Hyundai', 'Tata', 'Maruti', 'Kia', 'Honda', 'MG', 'Volkswagen']
+export const fuelTypes = ['All', 'Petrol', 'Diesel', 'Petrol Hybrid', 'Petrol + BS6']
+export const carTypes = ['All', 'SUV', 'Compact SUV', 'Off-Road', 'Sedan', 'MPV', 'Hatchback']
